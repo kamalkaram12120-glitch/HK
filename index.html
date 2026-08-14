@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HK — Custom Wear</title>
+<meta name="description" content="HK Custom Wear — ملابس نسائية تفصيل حسب الطلب.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="container nav">
+<a class="brand" href="#home"><span>H</span>K</a>
+<nav><a href="#collection">COLLECTION</a><a href="#custom">CUSTOM</a><a href="#about">ABOUT</a><a href="#contact">CONTACT</a></nav>
+<a class="top-btn" href="#custom">اطلبي الآن</a><button class="menu">☰</button>
+</div></header>
+
+<section class="hero" id="home"><div class="container hero-grid">
+<div><p class="kicker">HK / CUSTOM WEAR</p><h1>Wear it.<br><em>Make it yours.</em></h1>
+<p class="lead">تصميمات نسائية تتفصل مخصوص ليكِ — من البلوزات والدريسات إلى القطع اللي تبدأ من فكرتك.</p>
+<div class="actions"><a class="btn dark" href="#collection">شاهدي المجموعة</a><a class="btn outline" href="#custom">صممي قطعتك</a></div>
+<div class="mini"><span><b>01</b> تفصيل حسب الطلب</span><span><b>02</b> اختيار اللون والقماش</span><span><b>03</b> تنفيذ على مقاسك</span></div></div>
+<div class="hero-art"><div class="monogram">HK</div><div class="label">NEW<br>DROP / 01</div></div>
+</div></section>
+
+<section class="section" id="collection"><div class="container">
+<div class="head"><div><p class="kicker">THE COLLECTION</p><h2>اختاري موديلك</h2></div><p>كل قطعة هنا مجرد بداية — التفاصيل قابلة للتعديل حسب ذوقك.</p></div>
+<div class="filters"><button class="active" data-f="all">الكل</button><button data-f="blouse">بلوزات</button><button data-f="dress">دريسات</button><button data-f="custom">Custom</button></div>
+<div class="grid" id="products"></div>
+</div></section>
+
+<section class="custom" id="custom"><div class="container custom-grid">
+<div class="custom-copy"><p class="kicker">YOUR PIECE / YOUR WAY</p><h2>عندك فكرة؟<br><em>خلّيها قطعة.</em></h2><p>ابعتي لنا التصميم أو الفكرة والمقاسات والتفاصيل. هنراجع الطلب ونتواصل معكِ لتأكيد السعر وموعد التنفيذ.</p>
+<div class="steps"><div><b>01</b><span>اختاري القطعة</span></div><div><b>02</b><span>أضيفي التفاصيل</span></div><div><b>03</b><span>نتواصل للتأكيد</span></div></div></div>
+<form id="orderForm"><h3>طلب تفصيل</h3>
+<label>الاسم<input name="name" required placeholder="اسمك"></label>
+<label>رقم واتساب<input name="phone" required type="tel" placeholder="01xxxxxxxxx"></label>
+<label>نوع القطعة<select name="type"><option>بلوزة</option><option>دريس</option><option>فستان</option><option>طقم</option><option>تصميم خاص</option></select></label>
+<div class="two"><label>المقاس<input name="size" placeholder="S / M / L أو المقاسات"></label><label>اللون<input name="color" placeholder="مثال: أسود"></label></div>
+<label>التفاصيل<textarea name="details" rows="4" placeholder="القماش، الطول، الأكمام، أي تفاصيل..."></textarea></label>
+<label>صورة التصميم (اختياري)<input name="image" type="file" accept="image/*"></label>
+<button class="btn dark full">إرسال الطلب على واتساب</button>
+<small>يمكنك تغيير رقم واتساب البراند من ملف script.js.</small></form>
+</div></section>
+
+<section class="section" id="about"><div class="container about"><p class="kicker">ABOUT HK</p><h2>Simple. Personal. <em>Yours.</em></h2><p>HK براند صغير بدأ بفكرة بسيطة: بدل ما تشتري قطعة شبه كل الناس، نعمل لكِ القطعة اللي تناسب ذوقك ومقاسك.</p></div></section>
+<section class="cta"><div class="container"><div><p class="kicker">HK / CUSTOM WEAR</p><h2>جاهزة تعمليها بطريقتك؟</h2></div><a class="btn light" href="#custom">ابدئي الآن</a></div></section>
+<section class="section contact" id="contact"><div class="container contact-card"><div><p class="kicker">CONTACT</p><h2>Let's make it.</h2><p>للطلب والاستفسار تواصلي معنا مباشرة.</p></div><div><strong id="displayPhone">01016647955</strong><a id="wa" class="btn dark" target="_blank">واتساب</a></div></div></section>
+<footer><div class="container"><div class="brand">H<span>K</span></div><p>© 2026 HK Custom Wear</p></div></footer>
+<script src="script.js"></script>
+</body></html>
